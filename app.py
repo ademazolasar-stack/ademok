@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-
 import streamlit as st
 
 st.set_page_config(
@@ -58,7 +56,6 @@ if st.button("Орташа балды есептеу"):
 
         else:
             st.error("Үлгерімді жақсарту қажет.")
-=======
 
 import streamlit as st
 
@@ -118,4 +115,3 @@ if st.button("Орташа балды есептеу"):
 
         else:
             st.error("Үлгерімді жақсарту қажет.")
->>>>>>> 938a223801de444339fb48ce7f0d2d771fc83dce
