@@ -1,0 +1,16 @@
+date,product,category,city,quantity,price
+2026-12-01,Laptop,Electronics,Almaty,2,250000
+2026-12-02,Mouse,Accessories,Astana,5,5000
+2026-12-03,Phone,Electronics,Shymkent,3,180000
+2026-12-04,Headphones,Accessories,Almaty,4,15000
+2026-12-05,Keyboard,Accessories,Astana,6,12000
+2026-12-06,Monitor,Electronics,Almaty,2,95000
+2026-12-07,Tablet,Electronics,Shymkent,3,130000
+2026-12-08,Mouse,Accessories,Almaty,10,5000
+2026-12-09,Laptop,Electronics,Astana,1,250000
+2026-12-10,Headphones,Accessories,Shymkent,7,15000
+2026-12-11,Phone,Electronics,Almaty,4,180000
+2026-12-12,Keyboard,Accessories,Astana,8,12000
+2026-12-13,Monitor,Electronics,Shymkent,3,95000
+2026-12-14,Tablet,Electronics,Almaty,2,130000
+2026-12-15,Mouse,Accessories,Astana,12,5000
